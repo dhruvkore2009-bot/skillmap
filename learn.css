@@ -1,0 +1,307 @@
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f9fd;
+    color: #18243b;
+    line-height: 1.6;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    min-height: 75px;
+    padding: 15px 8%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e8edf5;
+}
+
+.logo {
+    color: #234fc7;
+    font-size: 27px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #18b58a;
+}
+
+.home-link {
+    text-decoration: none;
+    color: #3157d5;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 84%;
+    max-width: 1200px;
+    margin: 55px auto;
+}
+
+
+/* HEADING */
+
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.eyebrow {
+    color: #3157d5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.heading h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.heading > p:last-child {
+    color: #748097;
+}
+
+
+/* PATH CARDS */
+
+.path-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.path-card {
+    background: white;
+    padding: 28px;
+    border: 1px solid #e6eaf2;
+    border-radius: 15px;
+    transition: 0.25s;
+}
+
+.path-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(35, 60, 110, 0.09);
+}
+
+.card-icon {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.path-card h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.path-card p {
+    color: #748097;
+    font-size: 14px;
+    min-height: 65px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #3157d5;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+button:hover {
+    background: #2444b5;
+}
+
+
+/* ROADMAP SECTION */
+
+.roadmap-section {
+    margin-top: 75px;
+    scroll-margin-top: 25px;
+}
+
+.roadmap-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.roadmap-header h2 {
+    font-size: 27px;
+}
+
+.progress-box {
+    width: 240px;
+    color: #3157d5;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.progress-track {
+    height: 9px;
+    background: #e5eaf4;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: #18b58a;
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+
+/* TOPIC ITEMS */
+
+.topic-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: white;
+    border: 1px solid #e6eaf2;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 12px;
+    transition: 0.2s;
+}
+
+.topic-item:hover {
+    border-color: #b8c8f5;
+}
+
+.topic-item input {
+    width: 19px;
+    height: 19px;
+    accent-color: #3157d5;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.topic-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.topic-info p {
+    color: #748097;
+    font-size: 13px;
+}
+
+.topic-item.completed {
+    background: #f0f8f3;
+    border-color: #ccebd8;
+}
+
+.topic-item.completed h3 {
+    color: #21804b;
+}
+
+
+/* EMPTY MESSAGE */
+
+.empty-message {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    color: #748097;
+    text-align: center;
+    border: 1px solid #e6eaf2;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #17233a;
+    text-align: center;
+    padding: 35px 8%;
+    color: white;
+}
+
+.footer .logo {
+    color: white;
+}
+
+.footer p {
+    color: #c0cada;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .path-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .roadmap-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .progress-box {
+        width: 100%;
+    }
+
+    .heading h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .path-card {
+        padding: 22px;
+    }
+
+    .topic-item {
+        padding: 15px;
+    }
+
+}

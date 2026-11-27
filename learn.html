@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillMap - Learning Roadmaps</title>
+
+    <link rel="stylesheet" href="learn.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="home.html" class="logo">
+            SkillMap<span>.</span>
+        </a>
+
+        <a href="home.html" class="home-link">
+            ← Back to Home
+        </a>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="container">
+
+        <!-- PAGE HEADING -->
+
+        <section class="heading">
+
+            <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+
+            <h1>Choose Your Learning Path</h1>
+
+            <p>
+                Select a skill and follow a structured roadmap
+                from beginner to advanced.
+            </p>
+
+        </section>
+
+
+        <!-- LEARNING PATH CARDS -->
+
+        <section class="path-grid">
+
+            <article class="path-card">
+
+                <div class="card-icon">🌐</div>
+
+                <h2>Web Development</h2>
+
+                <p>
+                    Learn HTML, CSS and JavaScript
+                    to build modern websites.
+                </p>
+
+                <button onclick="showRoadmap('web')">
+                    Start Learning →
+                </button>
+
+            </article>
+
+
+            <article class="path-card">
+
+                <div class="card-icon">🐍</div>
+
+                <h2>Python Programming</h2>
+
+                <p>
+                    Learn Python programming
+                    from basic to advanced.
+                </p>
+
+                <button onclick="showRoadmap('python')">
+                    Start Learning →
+                </button>
+
+            </article>
+
+
+            <article class="path-card">
+
+                <div class="card-icon">💻</div>
+
+                <h2>C Programming</h2>
+
+                <p>
+                    Build strong programming
+                    and logical thinking skills.
+                </p>
+
+                <button onclick="showRoadmap('c')">
+                    Start Learning →
+                </button>
+
+            </article>
+
+        </section>
+
+
+        <!-- ROADMAP DISPLAY -->
+
+        <section class="roadmap-section" id="roadmap-section">
+
+            <div class="roadmap-header">
+
+                <div>
+                    <p class="eyebrow">YOUR SELECTED ROADMAP</p>
+
+                    <h2 id="roadmap-title">
+                        Select a Learning Path
+                    </h2>
+                </div>
+
+                <div class="progress-box">
+
+                    <span id="progress-text">
+                        0% Completed
+                    </span>
+
+                    <div class="progress-track">
+
+                        <div id="progress-bar"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div id="topics-container">
+
+                <div class="empty-message">
+                    Select a learning path above to see its topics.
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="home.html" class="logo">
+            SkillMap<span>.</span>
+        </a>
+
+        <p>Learn. Practice. Grow.</p>
+
+        <p>© 2026 SkillMap</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="learn.js"></script>
+
+</body>
+</html>

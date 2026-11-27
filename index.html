@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillMap - Build Your Skills</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    
+<!-- NAVIGATION BAR -->
+<header class="navbar">
+
+    <a href="home.html" class="logo">
+        SkillMap<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="nav-links" id="nav-links">
+        <a href="home.html">Home</a>
+        <a href="learn.html">Learning Paths</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+
+    <a href="#paths" class="nav-button">Get Started</a>
+
+</header>
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">YOUR FUTURE STARTS HERE</p>
+
+                <h1>
+                    Discover Your Skills.
+                    <span>Build Your Future.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Learn new skills, follow structured roadmaps
+                    and track your learning journey with SkillMap.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#paths" class="primary-button">
+                        Explore Learning Paths
+                    </a>
+
+                    <a href="#features" class="secondary-button">
+                        Learn More
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-header">
+                        <div>
+                            <p class="small-text">YOUR LEARNING SPACE</p>
+                            <h3>Skill Overview</h3>
+                        </div>
+
+                        <span class="status">START HERE</span>
+                    </div>
+
+                    <div class="skill">
+                         <div class="skill-info">
+                             <span>Web Development</span>
+                             <span id="web-progress-text">0%</span>
+                     </div>
+                         <div class="progress">
+                              <div class="progress-fill web-fill" id="web-progress-bar"></div>
+                         </div>
+                    </div>
+
+     <!-- PYTHON PROGRESS -->
+     <div class="skill">
+         <div class="skill-info">
+             <span>Python</span>
+             <span id="python-progress-text">0%</span>
+         </div>
+         <div class="progress">
+             <div class="progress-fill python-fill" id="python-progress-bar"></div>
+         </div>
+     </div>
+
+<!-- C PROGRAMMING PROGRESS -->
+<div class="skill">
+    <div class="skill-info">
+        <span>C Programming</span>
+        <span id="c-progress-text">0%</span>
+    </div>
+    <div class="progress">
+        <div class="progress-fill c-fill" id="c-progress-bar"></div>
+    </div>
+</div>
+                    <p class="visual-note">
+                        Sample progress preview
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING PATHS -->
+        <section class="paths section" id="paths">
+
+            <div class="section-heading">
+                <p class="eyebrow">START LEARNING</p>
+                <h2>Choose Your Learning Path</h2>
+                <p>
+                    Select a subject and start building your
+                    technical skills step by step.
+                </p>
+            </div>
+
+            <div class="path-grid">
+
+                <!-- WEB DEVELOPMENT -->
+                <article class="path-card">
+                    <div class="card-icon">🌐</div>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Learn to create websites using HTML,
+                        CSS and JavaScript.
+                    </p>
+
+                    <a href="learn.html?path=web" class="card-link">
+                        Explore Roadmap →
+                    </a>
+                </article>
+
+
+                <!-- PYTHON -->
+                <article class="path-card">
+                    <div class="card-icon">🐍</div>
+
+                    <h3>Python Programming</h3>
+
+                    <p>
+                        Start programming with Python and
+                        develop problem-solving skills.
+                    </p>
+
+                    <a href="learn.html?path=python" class="card-link">
+                        Explore Roadmap →
+                    </a>
+                </article>
+
+
+                <!-- C PROGRAMMING -->
+                <article class="path-card">
+                    <div class="card-icon">💻</div>
+
+                    <h3>C Programming</h3>
+
+                    <p>
+                        Understand programming fundamentals
+                        and strengthen your logic.
+                    </p>
+
+                    <a href="learn.html?path=c" class="card-link">
+                        Explore Roadmap →
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features section" id="features">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHY SKILLMAP?</p>
+                <h2>Learn Smarter, Not Harder</h2>
+                <p>
+                    Everything you need to organize your learning journey.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Skill Assessment</h3>
+                    <p>
+                        Understand your current knowledge
+                        and identify areas to improve.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>Learning Roadmaps</h3>
+                    <p>
+                        Follow organized learning paths
+                        from beginner to advanced.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Track Progress</h3>
+                    <p>
+                        Monitor completed topics and
+                        your learning progress.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+
+            <p class="eyebrow">ABOUT SKILLMAP</p>
+
+            <h2>Your Learning Journey, One Step at a Time.</h2>
+
+            <p>
+                SkillMap is a student-focused learning platform
+                designed to make technical learning organized,
+                simple and accessible.
+            </p>
+
+            <a href="#paths" class="primary-button">
+                Start Exploring
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="home.html" class="logo">SkillMap<span>.</span></a>
+
+        <p>Learn. Practice. Grow.</p>
+
+        <p class="copyright">
+            © 2026 SkillMap. All rights reserved.
+        </p>
+    </footer>
+
+
+    <script src="index.js"></script>
+
+</body>
+</html>

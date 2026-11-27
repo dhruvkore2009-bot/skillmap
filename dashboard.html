@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillMap | Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="home.html" class="logo">SkillMap<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="home.html">Home</a>
+            <a href="learn.html">Learning Paths</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="dashboard.html" class="active">Dashboard</a>
+        </nav>
+    </header>
+
+    <!-- DASHBOARD HEADER -->
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <div>
+                <p class="eyebrow">YOUR LEARNING OVERVIEW</p>
+                <h1>My Dashboard</h1>
+                <p class="welcome-text">
+                    Track your learning journey and celebrate your progress.
+                </p>
+            </div>
+
+            <a href="learn.html" class="primary-btn">Continue Learning</a>
+        </section>
+
+        <!-- SUMMARY CARDS -->
+        <section class="summary-grid">
+
+            <article class="summary-card">
+                <div class="card-icon blue">📚</div>
+                <p>Total Topics</p>
+                <h2 id="total-topics">36</h2>
+                <span>Across all learning paths</span>
+            </article>
+
+            <article class="summary-card">
+                <div class="card-icon green">✓</div>
+                <p>Completed Topics</p>
+                <h2 id="completed-topics">0</h2>
+                <span>Topics you have completed</span>
+            </article>
+
+            <article class="summary-card">
+                <div class="card-icon purple">📈</div>
+                <p>Overall Progress</p>
+                <h2 id="overall-progress">0%</h2>
+                <span>Your learning completion</span>
+            </article>
+
+            <article class="summary-card">
+                <div class="card-icon orange">📝</div>
+                <p>Quiz Attempts</p>
+                <h2 id="quiz-attempts">0</h2>
+                <span>Total quizzes completed</span>
+            </article>
+
+        </section>
+
+        <!-- LEARNING PROGRESS -->
+        <section class="dashboard-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Learning Progress</h2>
+                    <p>Monitor your progress in each subject.</p>
+                </div>
+                <a href="learn.html" class="text-link">View Roadmaps →</a>
+            </div>
+
+            <div class="progress-grid">
+
+                <article class="progress-card">
+                    <div class="progress-title">
+                        <div class="subject-icon web-icon">🌐</div>
+                        <div>
+                            <h3>Web Development</h3>
+                            <p id="web-count">0 of 12 topics completed</p>
+                        </div>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill web-fill" id="web-bar"></div>
+                    </div>
+                    <div class="progress-footer">
+                        <span>Progress</span>
+                        <strong id="web-percent">0%</strong>
+                    </div>
+                </article>
+
+                <article class="progress-card">
+                    <div class="progress-title">
+                        <div class="subject-icon python-icon">🐍</div>
+                        <div>
+                            <h3>Python Programming</h3>
+                            <p id="python-count">0 of 12 topics completed</p>
+                        </div>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill python-fill" id="python-bar"></div>
+                    </div>
+                    <div class="progress-footer">
+                        <span>Progress</span>
+                        <strong id="python-percent">0%</strong>
+                    </div>
+                </article>
+
+                <article class="progress-card">
+                    <div class="progress-title">
+                        <div class="subject-icon c-icon">💻</div>
+                        <div>
+                            <h3>C Programming</h3>
+                            <p id="c-count">0 of 12 topics completed</p>
+                        </div>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill c-fill" id="c-bar"></div>
+                    </div>
+                    <div class="progress-footer">
+                        <span>Progress</span>
+                        <strong id="c-percent">0%</strong>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- QUIZ PERFORMANCE -->
+        <section class="dashboard-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Quiz Performance</h2>
+                    <p>Check your latest quiz results.</p>
+                </div>
+                <a href="quiz.html" class="text-link">Take a Quiz →</a>
+            </div>
+
+            <div class="quiz-grid">
+
+                <article class="quiz-card">
+                    <div class="quiz-card-top">
+                        <h3>Web Development</h3>
+                        <span class="quiz-symbol">🌐</span>
+                    </div>
+                    <h2 id="web-score">No attempts</h2>
+                    <p id="web-quiz-detail">Take your first quiz</p>
+                </article>
+
+                <article class="quiz-card">
+                    <div class="quiz-card-top">
+                        <h3>Python</h3>
+                        <span class="quiz-symbol">🐍</span>
+                    </div>
+                    <h2 id="python-score">No attempts</h2>
+                    <p id="python-quiz-detail">Take your first quiz</p>
+                </article>
+
+                <article class="quiz-card">
+                    <div class="quiz-card-top">
+                        <h3>C Programming</h3>
+                        <span class="quiz-symbol">💻</span>
+                    </div>
+                    <h2 id="c-score">No attempts</h2>
+                    <p id="c-quiz-detail">Take your first quiz</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- QUICK ACTIONS -->
+        <section class="quick-actions">
+            <h2>Keep Learning</h2>
+            <p>Small steps every day lead to big achievements.</p>
+
+            <div class="action-buttons">
+                <a href="learn.html?path=web" class="action-btn">Web Development</a>
+                <a href="learn.html?path=python" class="action-btn">Learn Python</a>
+                <a href="learn.html?path=c" class="action-btn">Learn C</a>
+                <a href="quiz.html" class="action-btn secondary-btn">Practice Quiz</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 SkillMap. Keep learning, keep growing.</p>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
